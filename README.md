@@ -125,8 +125,6 @@ Users should be able to customise the appearance of their notes, including:
 
 ## 🛠️ Technology Stack
 
-## 🛠️ Technology Stack
-
 The application will be developed using the following technologies:
 
 | Technology          | Purpose                                                       |
