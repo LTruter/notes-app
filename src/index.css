@@ -1,4 +1,7 @@
-header {
-  background-color: #bf5700;
-  color: #fff;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
 }
