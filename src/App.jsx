@@ -1,4 +1,4 @@
-import UserHomePage from "./components/UserHomePage";
+import UserHomePage from "./components/UserHomePage/UserHomePage";
 
 function App() {
   return (
