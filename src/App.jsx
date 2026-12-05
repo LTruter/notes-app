@@ -1,12 +1,10 @@
-import DefaultHomePage from "./components/DefaultHomePage";
-import Header from "./components/Header/Header";
+import UserHomePage from "./components/UserHomePage";
 
 function App() {
   return (
     <>
-      <Header />
       <main>
-        <DefaultHomePage />
+        <UserHomePage />
       </main>
     </>
   );

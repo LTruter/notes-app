@@ -4,7 +4,7 @@ function Header() {
   return (
     <header>
       <h1>Notes app</h1>
-      <a id="user-account">Sign in</a>
+      <a id="user-account">$USERNAME</a>
     </header>
   );
 }
